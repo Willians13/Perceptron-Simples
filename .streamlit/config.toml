@@ -1,0 +1,7 @@
+[server]
+# não pergunta e-mail nem tenta abrir o navegador sozinho
+headless = true
+
+[browser]
+# não tenta enviar estatísticas de uso para a internet
+gatherUsageStats = false
